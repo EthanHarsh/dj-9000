@@ -1,0 +1,14 @@
+{
+  "extends": ["next/core-web-vitals"],
+  "overrides": [
+    {
+      "files": ["**/*.{test,spec}.{ts,tsx}", "src/test/**/*"],
+      "plugins": ["testing-library"],
+      "extends": ["plugin:testing-library/react"],
+      "env": {
+        "jest": true,
+        "browser": true
+      }
+    }
+  ]
+}
